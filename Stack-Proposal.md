@@ -1,4 +1,4 @@
-front:
+front
   * React + Typescript
   * libraries:
     * Redux
