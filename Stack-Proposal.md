@@ -3,6 +3,7 @@ front
   * libraries:
     * Redux
     * Drawing: http://paperjs.org/tutorials/interaction/creating-mouse-tools/
+      * React adapter: https://github.com/psychobolt/react-paperjs
     * Chat: UI ourselves, https://socket.io/get-started/chat/
 
 back
