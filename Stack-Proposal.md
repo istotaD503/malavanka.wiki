@@ -2,6 +2,8 @@ front
   * React + Typescript
   * libraries:
     * Redux
+    * Drawing: http://paperjs.org/tutorials/interaction/creating-mouse-tools/
+    * Chat: UI ourselves, https://socket.io/get-started/chat/
 
 back
   * Node.js + Typescript (rewrite to Deno.land later)
