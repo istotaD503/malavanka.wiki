@@ -4,7 +4,7 @@ front
     * Redux
 
 back
-  * Node.js + Typescript
+  * Node.js + Typescript (rewrite to Deno.land later)
   * Firestore
   * libraries:
     * koa/express (see if koa compatible with Firebase Hosting)
