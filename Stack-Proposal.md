@@ -5,6 +5,7 @@ front:
 
 back
   * Node.js + Typescript
+  * Firestore
   * libraries:
     * koa/express (see if koa compatible with Firebase Hosting)
 
