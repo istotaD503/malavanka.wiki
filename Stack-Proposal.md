@@ -1,11 +1,11 @@
 front:
   * React + Typescript
-  libraries:
+  * libraries:
     * Redux
 
 back
   * Node.js + Typescript
-  libraries:
+  * libraries:
     * koa/express (see if koa compatible with Firebase Hosting)
 
 deployment
